@@ -1,0 +1,3 @@
+Car Concept (c) 2024 Darmstadt Graphics Group GmbH, by Eric Chadwick, CC BY 4.0. Khronos logos are Khronos trademarks.
+https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+Camdeboo Road HDRI and Asphalt 04: Poly Haven, CC0. Three.js: MIT.

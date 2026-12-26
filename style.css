@@ -1,0 +1,14 @@
+html,body{margin:0;height:100%;overflow:hidden;background:#07090f;color:#fff;font:italic 700 14px system-ui,sans-serif;touch-action:none;user-select:none;-webkit-user-select:none}
+canvas{display:block}[hidden]{display:none!important}
+#load,#menu{position:fixed;inset:0;z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:10px;overflow:auto;text-align:center;background:linear-gradient(120deg,#07090fee,#1a2238dd)}
+h1{margin:0;font-size:34px;letter-spacing:6px;background:linear-gradient(90deg,#ff7a1a,#00d6ff);-webkit-background-clip:text;color:transparent}
+.bar{width:60%;height:4px;background:#fff2}.bar i{display:block;height:100%;width:0;background:#00d6ff}
+button,select{font:inherit;color:#fff;background:#0b1020b3;border:1px solid #ffffff55;border-radius:10px;padding:8px 18px}
+#go{background:#ff7a1a;border:0;padding:12px 60px;font-size:20px}
+#hud>*{position:fixed}#hud button{height:68px;min-width:72px}
+#hud button:active{background:#00d6ff66}
+#left{left:20px;bottom:24px}#right{left:112px;bottom:24px}
+#gas{right:20px;bottom:24px;height:104px!important}#brake{right:108px;bottom:24px}#hand{right:196px;bottom:24px}#nitro{right:20px;bottom:142px;border-color:#00d6ff!important}
+#cam,#open{top:10px;height:40px!important;padding:0 12px}#cam{right:100px}#open{right:14px}
+#dial{left:50%;bottom:8px;width:150px;height:150px;transform:translateX(-50%);pointer-events:none}
+#lap{left:16px;top:12px;text-shadow:0 1px 4px #000;white-space:pre}

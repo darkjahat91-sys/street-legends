@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Street Legends</title><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head><body>
+<div id="load"><h1>STREET LEGENDS</h1><div class="bar"><i id="fill"></i></div><p id="status">Starting</p></div>
+<div id="hud">
+<div id="lap"></div><canvas id="dial" width="256" height="256"></canvas>
+<button id="cam">CAMERA</button><button id="open">MENU</button>
+<button id="left">◀</button><button id="right">▶</button>
+<button id="gas">GAS</button><button id="brake">BRAKE<small>/REV</small></button><button id="hand">DRIFT</button><button id="nitro">NITRO</button>
+</div>
+<div id="menu" hidden><h1>STREET LEGENDS</h1>
+<label>Graphics <select id="quality"><option>Low</option><option>Medium</option><option>High</option></select></label>
+<label>Paint <select id="paint"></select></label>
+<button id="go">DRIVE</button><button id="reset">RESET CAR</button><button id="install" hidden>INSTALL APP</button>
+<p id="offline">Checking offline files…</p><p>Car: Eric Chadwick / DGG, CC BY 4.0. Sky and road: Poly Haven, CC0.</p></div>
+<script src="files.js"></script><script type="module" src="main.js"></script>
+</body></html>
