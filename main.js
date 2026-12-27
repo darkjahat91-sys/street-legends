@@ -105,6 +105,8 @@ async function paint(i){
     jobs.push(gltf.parser.getDependency('material',map.material).then(mat=>{o.material=mat;gltf.parser.assignFinalMaterial(o)}));
   });
   await Promise.all(jobs);
+  // darker cabin trim: the light variants washed out in the sunset lighting
+  car.traverse(o=>{const m=o.material;if(o.isMesh&&/^Interior/.test(m.name)&&!m.userData.dim){m.userData.dim=1;m.color.multiplyScalar(.18);m.envMapIntensity=.5}});
 }
 
 const s=newCar(),input={steer:0,gas:0,brake:0,hand:0,nitro:0},held={};
